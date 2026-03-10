@@ -1,0 +1,19 @@
+SELECT
+  guid,
+  COALESCE(id_interaccion, guid::text) AS id_registro,
+  id_actividad_llamada,
+  nombre_experto_api,
+  nombre_prospecto,
+  des_actividad_llamada,
+  campana,
+  estado,
+  duracion_seconds,
+  fecha,
+  nombre_auditor,
+  friccion,
+  auditoria_humana,
+  transcripcion,
+  resumen_interaccion
+FROM public.interacciones
+ORDER BY fecha DESC NULLS LAST
+LIMIT 50;

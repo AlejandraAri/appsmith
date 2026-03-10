@@ -1,0 +1,19 @@
+{
+  "appIsExample": false,
+  "appLayout": {
+    "type": "TABLET_LARGE"
+  },
+  "applicationVersion": 2,
+  "collapseInvisibleWidgets": true,
+  "color": "#F3F1C7",
+  "evaluationVersion": 2,
+  "pages": [
+    {
+      "id": "AuditoriaLlamadas",
+      "isDefault": true
+    }
+  ],
+  "unpublishedAppLayout": {
+    "type": "TABLET_LARGE"
+  }
+}
